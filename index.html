@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Bubble Tap – Find the Correct Bubbles</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Welcome screen: shown first, same background as the game -->
+  <section id="welcome-screen" class="screen bg-cover">
+    <div class="logo-row">
+      <img class="logo-icon" src="assets/bubbles/bubble-4.png" alt="" />
+      <h1 class="game-logo">Bubble Burst</h1>
+      <img class="logo-icon" src="assets/bubbles/bubble-5.png" alt="" />
+    </div>
+    <button id="lets-go-btn" class="corner-btn">
+      <img class="btn-icon" src="assets/bubbles/bubble-2.png" alt="" />
+      Let's Go
+    </button>
+  </section>
+
+  <!-- Game screen: top bar + playable area -->
+  <div id="game-screen" class="screen game-screen hidden">
+    <header class="top-bar">
+      <span class="game-title">🫧 Bubble Tap</span>
+      <div class="instruction" id="instruction">Tap all the MONTHS!</div>
+    </header>
+
+    <!-- Main playable area -->
+    <main id="game-area" class="game-area">
+      <!-- Bubbles are injected here by script.js -->
+    </main>
+  </div>
+
+  <!-- Level-complete overlay: shown briefly, then auto-advances to next level -->
+  <div id="level-complete-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <h2>Level Complete! ⭐</h2>
+      <p id="level-complete-text">You found all the correct bubbles!</p>
+    </div>
+  </div>
+
+  <!-- End screen: shown once every level has been completed -->
+  <section id="end-screen" class="screen bg-cover hidden">
+    <h1 class="end-title">The End</h1>
+    <p class="end-subtitle">You cleared every level!</p>
+    <button id="replay-btn" class="corner-btn">
+      <img class="btn-icon" src="assets/bubbles/bubble-6.png" alt="" />
+      Replay
+    </button>
+  </section>
+
+  <!-- Optional audio (game works fine if files are missing) -->
+  <audio id="sound-pop" src="assets/audio/bubble-pop.wav" preload="auto"></audio>
+  <audio id="sound-correct" src="assets/audio/correct.wav" preload="auto"></audio>
+  <audio id="sound-wrong" src="assets/audio/wrong.wav" preload="auto"></audio>
+  <audio id="sound-click" src="assets/audio/button-click.wav" preload="auto"></audio>
+  <audio id="sound-bg-music" src="assets/audio/bg-music.wav" preload="auto" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
